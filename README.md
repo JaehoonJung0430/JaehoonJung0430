@@ -45,8 +45,8 @@ I'm a member of IMSI Lab at Seoul National University and an undergraduate resea
 
 - **Human Subjects Research Ethics Training** (Sep 2026)
 - **KAIST AI/SW Program for Military Personnel** (Apr – May 2026)
+- **SK AI Data Academy (SKADA), Basic & Intermediate** (Aug 2024)
 - **Stanford CS231n (2025), Independent Study**
-- **SK AI Data Academy (SKADA), Basic & Intermediate**
 <!-- archive:end -->
 
 ## Technical Skills
