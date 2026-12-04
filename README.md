@@ -37,7 +37,7 @@ I'm a member of IMSI Lab at Seoul National University and an undergraduate resea
 ## Activities
 
 - **BOAZ 27th, AI Track (formerly Data Analytics)**, AI Track Member, Research Materials Team Staff (Jul 2026 – Present)
-- **UMC 7th SpringBoot Challenger**, SpringBoot Challenger (Oct 2024 – Feb 2025)
+- **UMC 7th SpringBoot Challenger**, SpringBoot Challenger (Sep 2024 – Feb 2025)
 - **GDGoC Hongik, DevRel Team**, DevRel Team Member, Core Member (Jul – Dec 2024)
 - **COK, Hongik Computer Engineering Badminton Club**, Planning Executive (Jul 2023 – Aug 2024)
 
