@@ -2,39 +2,52 @@
 
 ## Hi there, I'm Jaehoon 👋
 
-I'm an undergraduate student majoring in **Computer Engineering**, preparing for graduate studies in AI. I am deeply interested in exploring **AI Agents, HCI (Human-Computer Interaction), and HAI (Human-AI Interaction)**.
+<!-- archive:start -->
+I'm a Computer Engineering undergraduate at Hongik University in Seoul. I build AI agents and the backend systems behind them.
 
-- Interested in **AI Agents**, **HCI / HAI**, and **Backend Architecture**
-- Currently researching and building projects connecting **AI Pipelines and Backend Services**
+I'm interested in intelligent systems that can reason, use tools, and adapt to the person using them, across LLM agents, multimodal learning, and human-AI interaction.
 
-Please feel free to contact me at david040430@naver.com or connect on [LinkedIn](https://www.linkedin.com/in/jaehoon-jung-36391b339)
+I'm a member of IMSI Lab at Seoul National University and an undergraduate researcher at AAA Lab, Sungkyunkwan University.
+
+[Website](https://jaehoonjung0430.github.io/) · [Email](mailto:pooh20030430@gmail.com) · [LinkedIn](https://www.linkedin.com/in/jaehoon-jung-36391b339)
 
 ## Education
 
-**Hongik University**
-- B.S. in **Computer Engineering** | (Mar 2023 – Present)
+- **Hongik University**, B.S. (in progress), Computer Engineering (Mar 2023 – Present)
 
-## Experience & Activities
+## Research
 
-### 🔬 Research & Projects
-- **Sungkyunkwan University AAA Lab** — Undergraduate Research Assistant | (Sep 2026 – Present)
-- **CampusYA (AI Campus Utility Service)** — PM & Backend Lead | (Oct 2025 – Jun 2026)
-- **BF (Barrier-Free Map Service)** — Backend Team Leader
-- **OnBoarding (Comprehensive learning platform)** - Backend Develop
+- **IMSI Lab, Seoul National University**, Member (Nov 2026 – Present)
+- **AAA Lab, Sungkyunkwan University**, Undergraduate Researcher (Sep 2026 – Present)
 
-### 👥 Communities & Clubs
-- **BOAZ (Big Data Club)** — 27th Analysis Part & Tech Blog Staff | (Aug 2026 – Present)
-- **GDGoC Hongik** — DevRel Team | (Jul 2024 – Dec 2024)
-- **Hongik Univ. Badminton Club 'COK'** — Planning Dept Staff | (Jul 2023 – Aug 2024)
+## Projects
 
-### 📚 Education & Training
-- **UMC (University MakeUs Challenge)** — 7th SpringBoot Challenger
-- **SKADA (SK AI Data Academy)** — Beginner & Intermediate Trainee
-- **KAIST AI/SW Intensive Course for Military Personnel** — Trainee
+- **[2026 Military AI Contest (MAICON) Finals - Autonomous UGV](https://jaehoonjung0430.github.io/projects/proj-maicon-2026.html)**, Navigation, LLM Order Parsing & On-site Calibration (Nov 2026)<br>Finals of a military-civilian contest in which UGVs carry out urban tactical missions autonomously. Responsible for navigation, LLM order parsing, and on-site sensor calibration in Team CAMINO.
+- **[CampusYA](https://jaehoonjung0430.github.io/projects/proj-campusya.html)**, Project Manager, Backend Lead (Oct 2025 – Jun 2026)<br>AI campus platform that summarizes university announcements and answers student questions. Demoed in two rounds to Hongik University's planning office and student council.
+- **[BF (Barrier-Free Map)](https://jaehoonjung0430.github.io/projects/proj-bf-barrier-free-map.html)**, Backend Team Lead (Jan – Nov 2026)<br>Map service that helps people with disabilities and mobility limitations find places they can enter and routes they can take.
+- **[Who Moves the Market?](https://jaehoonjung0430.github.io/projects/proj-who-moves-the-market.html)**, Team Member (Aug 2026)<br>Event study of stock-market responses to posts by Donald Trump and Elon Musk, with statistical control for confounders.
+- **[Onboarding](https://jaehoonjung0430.github.io/projects/proj-onboarding.html)**, Backend Developer (Jan – Mar 2025)<br>Learning platform that organizes videos and articles into step-by-step collections and tracks progress.
+- **[ASVF International Team Project - Animal-Welfare Egg Monitoring](https://jaehoonjung0430.github.io/projects/proj-asvf-egg-monitoring.html)**, Korean Representative (Apr 2026)<br>Proposed, with an international team, an egg marketplace where a QR code on each egg shows live video of the hens and an analysis of their stress.
 
 ## Awards
 
-- **Prize Winner** — Alliance Student's Venture Forum (ASVF) Korea Preliminary Round
+- **3rd Place, Excellence Award (Chief of Naval Operations Award), 2026 Military AI Contest (MAICON)** (Nov 2026)
+- **Prize Winner, 2026 Alliance Students' Venture Forum (ASVF) Korean Representative Selection** (Jan 2026)
+
+## Activities
+
+- **BOAZ 27th, Data Analytics Track**, Data Analytics Track Member, Research Materials Team Staff (Jul 2026 – Present)
+- **UMC 7th SpringBoot Challenger**, SpringBoot Challenger (Oct 2024 – Feb 2025)
+- **GDGoC Hongik, DevRel Team**, DevRel Team Member, Core Member (Jul – Dec 2024)
+- **COK, Hongik Computer Engineering Badminton Club**, Planning Executive (Jul 2023 – Aug 2024)
+
+## Training
+
+- **Human Subjects Research Ethics Training** (Sep 2026)
+- **KAIST AI/SW Program for Military Personnel** (Apr – May 2026)
+- **Stanford CS231n (2025), Independent Study**
+- **SK AI Data Academy (SKADA), Basic & Intermediate**
+<!-- archive:end -->
 
 ## Technical Skills
 
