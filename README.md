@@ -9,7 +9,7 @@ I'm interested in intelligent systems that can reason, use tools, and adapt to t
 
 I'm a member of IMSI Lab at Seoul National University and an undergraduate researcher at AAA Lab, Sungkyunkwan University.
 
-[Website](https://jaehoonjung0430.github.io/) · [Email](mailto:pooh20030430@gmail.com) · [LinkedIn](https://www.linkedin.com/in/jaehoon-jung-36391b339)
+[Website](https://jaehoonjung0430.github.io/) · [Email](mailto:pooh20030430@gmail.com) · [LinkedIn](https://www.linkedin.com/in/jjh0430)
 
 ## Education
 
@@ -36,7 +36,7 @@ I'm a member of IMSI Lab at Seoul National University and an undergraduate resea
 
 ## Activities
 
-- **BOAZ 27th, Data Analytics Track**, Data Analytics Track Member, Research Materials Team Staff (Jul 2026 – Present)
+- **BOAZ 27th, AI Track (formerly Data Analytics)**, AI Track Member, Research Materials Team Staff (Jul 2026 – Present)
 - **UMC 7th SpringBoot Challenger**, SpringBoot Challenger (Oct 2024 – Feb 2025)
 - **GDGoC Hongik, DevRel Team**, DevRel Team Member, Core Member (Jul – Dec 2024)
 - **COK, Hongik Computer Engineering Badminton Club**, Planning Executive (Jul 2023 – Aug 2024)
