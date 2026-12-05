@@ -28,7 +28,7 @@ I'm a member of IMSI Lab at Seoul National University and an undergraduate resea
 - **[M4KER: CLIP-Based Ad Style Retrieval and Generation](https://jaehoonjung0430.github.io/projects/proj-clip-adstyle.html)**, Team Lead (Nov – Dec 2026)<br>A web prototype that finds real ads matching a product photo and a one-line style prompt, then uses the chosen ad as a reference to generate a new background while keeping the product unchanged.
 - **[Who Moves the Market?](https://jaehoonjung0430.github.io/projects/proj-who-moves-the-market.html)**, Team Member (Aug 2026)<br>Event study of stock-market responses to posts by Donald Trump and Elon Musk, with statistical control for confounders.
 - **[Onboarding](https://jaehoonjung0430.github.io/projects/proj-onboarding.html)**, Backend Developer (Jan – Mar 2025)<br>Learning platform that organizes videos and articles into step-by-step collections and tracks progress.
-- **[ASVF International Team Project - Animal-Welfare Egg Monitoring](https://jaehoonjung0430.github.io/projects/proj-asvf-egg-monitoring.html)**, Korean Representative (Apr 2026)<br>Proposed, with an international team, an egg marketplace where a QR code on each egg shows live video of the hens and an analysis of their stress.
+- **[ASVF Military Team Project - Animal-Welfare Egg Monitoring](https://jaehoonjung0430.github.io/projects/proj-asvf-egg-monitoring.html)**, Korean Representative (Apr 2026)<br>Proposed, with a team of fellow servicemembers, an egg marketplace where a QR code on each egg shows live video of the hens and an analysis of their stress.
 
 ## Awards
 
